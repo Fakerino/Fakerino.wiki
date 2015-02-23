@@ -1,4 +1,10 @@
 [Home]
+[Installation]
+[Quick start]
+[Use a configuration file]
+[Functionalities]
+[Outputs Format]
+
 [Home]:https://github.com/niklongstone/Fakerino/wiki/
 [Installation]:https://github.com/niklongstone/Fakerino/wiki/Installation
 [Quick start]:https://github.com/niklongstone/Fakerino/wiki/Quick-start

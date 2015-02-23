@@ -1,3 +1,4 @@
+[Home]
 [Home]:https://github.com/niklongstone/Fakerino/wiki/
 [Installation]:https://github.com/niklongstone/Fakerino/wiki/Installation
 [Quick start]:https://github.com/niklongstone/Fakerino/wiki/Quick-start

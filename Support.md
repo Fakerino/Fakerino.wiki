@@ -1,2 +1,2 @@
 # Support
-For support bug issues, please use the [Issue](https://github.com/niklongstone/Fakerino/issues) page.
+For support bug issues, please use the [Github Issue](https://github.com/niklongstone/Fakerino/issues) page.

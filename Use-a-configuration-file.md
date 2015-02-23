@@ -1,7 +1,7 @@
 # Use a configuration file
 With a configuration file you could use all the power of Fakerino and fake more complex object in one shot instead of call several times the same functions.
 
-The default configuration tag (could be modified) that Fakerino uses for recognize an element is:
+The default configuration tag (could be modified see [Advance configuration](https://github.com/niklongstone/Fakerino/wiki/Advance-configuration)) that Fakerino uses for recognize an element is:
     
     fake
 this means that for configure multiple element:

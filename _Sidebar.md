@@ -2,7 +2,7 @@
 [Install](https://github.com/niklongstone/Fakerino/wiki/Installation)  
 [Quick start](https://github.com/niklongstone/Fakerino/wiki/Quick-start)  
 [Use a configuration file](https://github.com/niklongstone/Fakerino/wiki/Use-a-configuration-file) 
-[Advance configuration file]https://github.com/niklongstone/Fakerino/wiki/Advance-Configuration 
+[Advance configuration](https://github.com/niklongstone/Fakerino/wiki/Advance-Configuration)  
 [Functionalities](https://github.com/niklongstone/Fakerino/wiki/Functionalities)  
 [Outputs Format](https://github.com/niklongstone/Fakerino/wiki/Outputs-format)  
 [RoadMap](https://github.com/niklongstone/Fakerino/wiki/RoadMap)  

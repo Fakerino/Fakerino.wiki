@@ -4,3 +4,5 @@
 [Use a configuration file](https://github.com/niklongstone/Fakerino/wiki/Use-a-configuration-file)  
 [Functionalities](https://github.com/niklongstone/Fakerino/wiki/Functionalities)  
 [Outputs Format](https://github.com/niklongstone/Fakerino/wiki/Outputs-format)
+[RoadMap](https://github.com/niklongstone/Fakerino/wiki/RoadMap)
+[Contribute](https://github.com/niklongstone/Fakerino/wiki/Contribute)

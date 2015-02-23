@@ -30,7 +30,7 @@ With the above configuration you could fake the whole fake1 structure or the sec
 You could also continue to use the basic fake calls everytime ($fakerino->fake('Name');).
 
 **Note**  
-The fake elements must be with the first letter uppercase.
+The fake elements must have the first letter in uppercase (**N**ame, **S**urname).
 
 ####Examples of supported configurations.
 #####Xml configuration

@@ -5,4 +5,4 @@
 ### Array
     $fakerino->fake('Name')->toArray();
 ### Json
-    $fakerino->fake('Name')->toJson;
+    $fakerino->fake('Name')->toJson();

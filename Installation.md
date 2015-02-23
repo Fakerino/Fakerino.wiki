@@ -8,8 +8,8 @@ Composer it's the fastest way to install Fakerino.
 ***
 **NOTE**  
 the last paramenter in the above command is the project folder and could be changed with a custom one, example:
-    
-    composer create-project fakerino/fakerino myFakerinoFolder
+
+```composer create-project fakerino/fakerino myFakerinoFolder```
 
 
 [get Composer]:https://getcomposer.org/download/

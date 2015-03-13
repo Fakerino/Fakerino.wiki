@@ -20,12 +20,12 @@ $conf['fakeFilePath'] = "/your/file/path";  //without slash at the end
 
 $conf['mycustom'] = array(
 'mycustom-one' => array(
-    'Name' => array('length' => 3),
-    'Surname' => null
+    'FemaleName'
+    'Surname'
 ),
 'mycustom-two' => array(
-    'Name' => array('length' => 6),
-    'Surname' => null
+    'MaleName'
+    'Surname'
 ));
 ```
 

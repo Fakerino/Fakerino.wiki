@@ -15,12 +15,12 @@ below an example of configuration in Php:
     <?php
     $conf['fake'] = array(
     'fake1' => array(
-        'Name' => array('length' => 3),
-        'Surname' => null
+        'MaleName',
+        'Surname'
     ),
     'fake2' => array(
-        'Name' => array('length' => 6),
-        'Surname' => null
+        'FemaleName',
+        'Surname'
     ));
 
 With the above configuration you could fake the whole fake1 structure or the second one in a very easy way.
@@ -28,9 +28,6 @@ With the above configuration you could fake the whole fake1 structure or the sec
     echo $fakerino->fake('fake2');
 
 You could also continue to use the basic fake calls everytime ($fakerino->fake('Name');).
-
-**Note**  
-The fake elements must have the first letter in uppercase (**N**ame, **S**urname).
 
 ####Examples of supported configurations.
 #####Xml configuration

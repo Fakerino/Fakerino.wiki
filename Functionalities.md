@@ -1,7 +1,9 @@
 # Functionalities
 
- - Loop, to generate N number of fake data
- - Fill entity, to set fake data inside a given Entity/Object 
+ - **Loop** generates N number of fake data.
+ - **Fill entity** sets fake data inside a given Entity/Object.
+ - File fake data, allows to extends Fakerino with your own fake data.
+ - Custom fake class, allows to extends Fakerino with your own class fake data.
 
 ### Loop
 The loop, allows to generate multiple fake data in one row of code.

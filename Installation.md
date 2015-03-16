@@ -13,10 +13,10 @@ the last paramenter in the above command is the project folder and could be chan
 ```composer create-project fakerino/fakerino myFakerinoFolder```
 
 
-Open Data Sample Project
+### Open Data Sample Project
 From the version 0.2.0 Fakerino integrates the [Open Data Sample Project](https://github.com/niklongstone/open-data-sample), it means that at the Fakerino intstallation automatically all the files from the ODS project will be installed.
 If in future you want to update the ODS file (because there is some additions) you must run that command from the Fakerino project folder:  
-    build/ods
+`build/ods`
  
 
 [get Composer]:https://getcomposer.org/download/

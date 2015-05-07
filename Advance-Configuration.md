@@ -3,7 +3,7 @@
 The default Fakerino configuration parameters are the follows:
 
     fakerinoTag = fake
-    locale = en_GB 
+    locale = en-GB 
     fakeFilePath = /data          
 
 **fakerinoTag** is used to identify complex object to fake inside the configuration.  
@@ -14,7 +14,7 @@ It's possible to override every parameters using a configuration file.
 ```
 //conf.php
 <?php
-$conf['locale'] = "en_US";
+$conf['locale'] = "en-US";
 $conf['fakerinoTag'] = "mycustom";
 $conf['fakeFilePath'] = "/your/file/path";  //without slash at the end
 

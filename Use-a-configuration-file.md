@@ -22,12 +22,13 @@ below an example of configuration in Php:
         'FemaleName',
         'Surname'
     ));
-
+The configuration file can be injected with:
+`$fakerino = Fakerino::create('filepath/conf.php');`  
 With the above configuration you could fake the whole fake1 structure or the second one in a very easy way.
-    echo $fakerino->fake('fake1');
-    echo $fakerino->fake('fake2');
+    `echo $fakerino->fake('fake1');`
+    `echo $fakerino->fake('fake2');`
 
-You could also continue to use the basic fake calls everytime ($fakerino->fake('Name');).
+You could also continue to use the basic fake calls everytime (`$fakerino->fake('Name');`).
 
 ####Examples of supported configurations.
 #####Xml configuration

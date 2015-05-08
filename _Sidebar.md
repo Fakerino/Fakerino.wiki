@@ -4,7 +4,7 @@
 [Use a configuration file](https://github.com/niklongstone/Fakerino/wiki/Use-a-configuration-file)  
 [Advance configuration](https://github.com/niklongstone/Fakerino/wiki/Advance-Configuration)  
 [Functionalities](https://github.com/niklongstone/Fakerino/wiki/Functionalities) 
-[Command line](https://github.com/niklongstone/Fakerino/wiki/Command-line-tool ) 
+[Command line](https://github.com/niklongstone/Fakerino/wiki/Command-line-tool)   
 [Outputs Format](https://github.com/niklongstone/Fakerino/wiki/Outputs-format)  
 [RoadMap](https://github.com/niklongstone/Fakerino/wiki/RoadMap)  
 [Support](https://github.com/niklongstone/Fakerino/wiki/Support)  

@@ -1,0 +1,23 @@
+From the 0.3.0 Fakerino includes a command line tools.
+
+```
+Usage:
+ app/fake <fake data name> [-j] [-n <integer>] [-c <config file path>]
+
+Options:
+ -j            Returns JSON format (default string)
+ -n <num>      Returns <num> times the result
+ -l            Changes the locale settings (default en-GB)
+ -c <conf>     Uses the <conf> file for generating data (override the locale -l if set)
+ -h            Displays this help
+```
+
+Examples:
+```
+app/fake -h //for help
+app/fake namemale surname //Travis Baldwin
+app/fake surname -j //["Brooks"]
+app/fake nameMale -n 2 //Nick Andy
+app/fake country -c path/config.ini //uses a config file
+app/fake surname -l de-DE //Schleßinger 
+```

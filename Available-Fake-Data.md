@@ -1,0 +1,24 @@
+# Available Fake Data
+
+Fake data is really easy, you can just call the Fakerino fake method with the name of desired data:
+```PHP 
+$fakerino->fake('nameFemale');
+```
+**NOTE** The name inside the fake method is not case sensitive.
+
+Below a list of the current supported fake data.
+
+##Core data
+ * GenericString,  
+  options:  
+  * length (default:[3-20])
+ * Integer,   
+  options:  
+  * length (default: [1-5]),  
+  * negative: true|false (default:false),  
+  * type: decimal, hex, octal, binary (default: decimal)
+
+##ODS data
+Fakerino, from version 0.2.0 integrates the [Open Data Sample Project](https://github.com/niklongstone/open-data-sample), you can access to all the ODS data by simply call the filename.
+
+for more information see the [List of available fake files] (https://github.com/niklongstone/open-data-sample/tree/master/data)

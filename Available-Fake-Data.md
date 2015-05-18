@@ -9,9 +9,10 @@ $fakerino->fake('nameFemale');
 Below a list of the current supported fake data.
 
 ##Core data
- * GenericString,  
+ * Text,  
   options:  
   * length (default:[3-20])
+  * addChar (used to add new chars to the default ones 0123456789abcdefghijklmnopqrstuvwxyz)
  * Integer,   
   options:  
   * length (default: [1-5]),  

@@ -1,4 +1,4 @@
-# Advance Configuration
+# Advanced Configuration
 
 The default Fakerino configuration parameters are the follows:
 

@@ -8,7 +8,7 @@ $fakerino->fake('nameFemale');
 
 Below a list of the current supported fake data.
 
-##Core data
+##Framework custom data
  * Text,  
   options:  
   * length (default:[3-20])

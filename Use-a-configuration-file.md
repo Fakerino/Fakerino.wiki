@@ -26,7 +26,9 @@ $conf['fake'] = array(
 );
 ```
 The configuration file can be injected with:  
-```PHP $fakerino = Fakerino::create('filepath/conf.php');```  
+```PHP
+$fakerino = Fakerino::create('filepath/conf.php');
+```  
 With the above configuration you could fake the whole fake1 structure or the second one in a very easy way.
 ```PHP
     echo $fakerino->fake('fake1');

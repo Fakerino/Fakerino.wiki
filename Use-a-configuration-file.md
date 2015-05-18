@@ -16,11 +16,11 @@ below an example of configuration in Php:
 <?php
 $conf['fake'] = array(
     'fake1' => array(
-        'MaleName',
+        'NameMale',
         'Surname'
     ),
     'fake2' => array(
-        'FemaleName',
+        'NameFemale',
         'Surname'
     )
 );
@@ -39,7 +39,7 @@ You could also continue to use the basic fake calls everytime (`$fakerino->fake(
 <?xml version="1.0"?>
 <fake>
     <fake1>
-        <Name/>
+        <NameFemale/>
         <Surname/>
     </fake1>
 </fake>
@@ -47,6 +47,6 @@ You could also continue to use the basic fake calls everytime (`$fakerino->fake(
 #####Ini configuration
 ```Ini
 [fake]
-fake1[]=Name
+fake1[]=NameFemale
 fake1[]=Surname
 ```

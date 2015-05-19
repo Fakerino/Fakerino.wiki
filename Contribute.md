@@ -1,5 +1,5 @@
 # Contribute
-Happy for everyone will contribute to this project.  
+Every contribution is really welcome.
 
 Easy step for contribute:
  - fork the project

@@ -7,7 +7,11 @@ The default Fakerino configuration parameters are the follows:
     fakeFilePath = /data          
 
 **fakerinoTag** is used to identify complex object to fake inside the configuration.  
-**locale** and **fakeFilePath** must point to your fake file folder directory, if the path is not correct Fakerino simply will return a random string instead of picking up the right fake value from the fake file.
+If you want to change the **fakeFilePath**, it must point to your custom fake files folder directory as follow:
+`/path/of/your/folder/`
+your directory has to have at least one other directory that describe the **locale** parameter
+`/path/of/your/folder/en-GB`  
+If the path is not correct Fakerino simply will return a random string instead of throwing an error.
 
 It's possible to override every parameters using a configuration file. 
 ######Example of custom configuration

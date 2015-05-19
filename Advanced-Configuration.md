@@ -15,7 +15,7 @@ If the path is not correct Fakerino simply will return a random string instead o
 
 It's possible to override every parameters using a configuration file. 
 ######Example of custom configuration
-```
+```PHP
 //conf.php
 <?php
 $conf['locale'] = "en-US";

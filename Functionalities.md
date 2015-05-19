@@ -44,6 +44,7 @@ Examples:
 $fakerino->fakeTemplate('template/path/response.xml');
 ```  
 ```XML
+//response.xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <response>
   <person>
@@ -55,6 +56,7 @@ $fakerino->fakeTemplate('template/path/response.xml');
 ```PHP 
 //string
 $fakerino->fakeTemplate('Hello Mr {{ surname }}');
+//output: Hello Mr Brown
 ```  
 
 ### Fake entity

@@ -1,7 +1,7 @@
 # Quick start
 
 1. Load the Fakerino class
-2. Initialize the Fakerino
+2. Create a Fakerino instance (only once)
 3. Fake the data
 
 ```PHP    

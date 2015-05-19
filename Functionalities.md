@@ -39,12 +39,14 @@ for further database configuration please read [Doctrine Dbal configuration](htt
 Providing a [Twig](http://twig.sensiolabs.org/) template, Fakerino can render the template with fake data inside.
 the fakeTemplate method accept both file or string.
 Examples:
-//file
+
 ```PHP
+//file
 $fakerino->fakeTemplate('template/path/file.html');
 ```  
-//string
+
 ```PHP 
+//string
 $fakerino->fakeTemplate('Hello Mr {{ surname }}');
 ```  
 

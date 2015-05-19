@@ -13,7 +13,7 @@ The loop, allows to generate multiple fake data in one row of code.
 The num() method is also available for [complex fake data](https://github.com/niklongstone/Fakerino/wiki/Advance-Configuration) and fakeTable.
 
 ### Fake table
-The fakeTable method supports Mysql, Sqlite, PostgresSQL, Oracle, Microsoft SQL.
+The fakeTable method supports Mysql, Sqlite, PostgresSQL, Oracle, Microsoft SQL.  
 ```PHP $fakerino->num(100)->fakeTable('tableName');```  
 
 The database connection must be set trough configuration's values.

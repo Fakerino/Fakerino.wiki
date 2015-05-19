@@ -1,7 +1,7 @@
 # Outputs format
 
 ### String
-    $fakerino->fake('Name');
+    echo $fakerino->fake('Name');
 ### Array
     $fakerino->fake('Name')->toArray();
 ### Json

@@ -1,10 +1,10 @@
 # Available Fake Data
 
-Fake data is really easy, you can just call the Fakerino fake method with the name of desired data:
+Generating fake data is really easy, you can just call the Fakerino fake method with the desired type:
 ```PHP 
 $fakerino->fake('nameFemale');
 ```
-**NOTE** The name inside the fake method is not case sensitive.
+**NOTE** The name inside the fake method is NOT case sensitive.
 
 Below a list of the current supported fake data.
 

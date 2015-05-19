@@ -32,7 +32,7 @@ $conf['database'] = array(
     'driver' => 'pdo_sqlite'
 );
 ```
-for further database configuration please read [Doctrine Dbal configuration](http://doctrine-dbal.readthedocs.org/en/latest/reference/configuration.html)
+for further database configuration please read the [Doctrine Dbal configuration](http://doctrine-dbal.readthedocs.org/en/latest/reference/configuration.html).
 
 ### Fake template
 Providing a [Twig](http://twig.sensiolabs.org/) template, Fakerino can render the template with fake data inside.
@@ -41,9 +41,17 @@ Examples:
 
 ```PHP
 //file
-$fakerino->fakeTemplate('template/path/file.html');
+$fakerino->fakeTemplate('template/path/response.xml');
 ```  
-
+```XML
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<response>
+  <person>
+     <name>{{ namemale }}</name>
+     <surname>{{ surname }}</surname>
+  </person>
+</response>
+```
 ```PHP 
 //string
 $fakerino->fakeTemplate('Hello Mr {{ surname }}');

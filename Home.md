@@ -6,9 +6,10 @@ like fill forms, database population, TDD, BDD, system mocks, and much more.
 
 The logical approach is very simple, Fakerino allows the developer to extends custom fake data types, but also provides some basic default fake types.
 
-Without any particular hack, Fakerino simply return a random string, thus If the develop would like to fake something not yet supported by Fakerino (or will make a wrong call),
-simply the result will be a random string, this for prevent an empty value, and to allow a very quick use of the tool.
+The Fakerino default fake data is a a random string, so if the developer would like to fake something not yet supported by Fakerino (or will make a wrong call),
+simply the result will be a string, without blocking the fake process.
 
 With a configuration file(optional), Fakerino could also return a particular aggregation type of data,
 for example It can generate fake data to describe a ”Person”.
+Fakerino can also fill with fake data a database table, a PHP entity object or render a custom template.
 

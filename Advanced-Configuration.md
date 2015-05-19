@@ -21,7 +21,8 @@ It's possible to override every parameters using a configuration file.
 $conf['locale'] = "en-US";
 $conf['fakerinoTag'] = "mycustom";
 $conf['fakeFilePath'] = "/your/file/path";  
-//fakeFilePath is without slash at the end and will contain at least the en-Us folder on it /your/file/path/en-US
+/* fakeFilePath is without slash at the end 
+   and will contain at least the en-Us folder on it /your/file/path/en-US */
 
 $conf['mycustom'] = array(
 'mycustom-one' => array(

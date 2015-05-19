@@ -40,9 +40,13 @@ Providing a [Twig](http://twig.sensiolabs.org/) template, Fakerino can render th
 the fakeTemplate method accept both file or string.
 Examples:
 //file
-```PHP $fakerino->fakeTemplate('template/path/file.html');```  
+```PHP
+$fakerino->fakeTemplate('template/path/file.html');
+```  
 //string
-```PHP $fakerino->fakeTemplate('Hello Mr {{ surname }}');```  
+```PHP 
+$fakerino->fakeTemplate('Hello Mr {{ surname }}');
+```  
 
 ### Fill entity
 The fill entity method, receive an Entity class in input and insert fake in every public properties and non public properties exposed by a public method setter.

@@ -23,3 +23,5 @@ Below a list of the current supported fake data.
 Fakerino, from version 0.2.0 integrates the [Open Data Sample Project](https://github.com/niklongstone/open-data-sample), you can access to all the ODS data by simply call the filename.
 
 for more information see the [List of available fake files] (https://github.com/niklongstone/open-data-sample/tree/master/data)
+
+If you need more data, you can add it without any particular programming skill, the ODS data files are a simple text files separated by new line.

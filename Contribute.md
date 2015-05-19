@@ -7,7 +7,7 @@ Easy step for contribute:
    - feat/name-of-feature
    - fix/bug-fix
    - issue/issue-number
- - write unit tests and make sure all tests of the entire project will pass, I strongly suggest the use of Travis CI
- - insert documentation on code, licence and author note and check the code style with tools like phpcs
+ - write unit tests and make sure all tests of the entire project will pass.
+ - insert documentation on code, licence and author note and check the code style([PSR-2](http://www.php-fig.org/psr/psr-2/)) with tools like phpcs
  - make a pull request on the develop branch
 

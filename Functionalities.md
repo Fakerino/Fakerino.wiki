@@ -1,21 +1,20 @@
 # Functionalities
 
  - **Loop** generates N number of fake data.
- - **Fill table** sets fake data inside a given Entity/Object.
-
+ - **Fale table** sets fake data inside a given Entity/Object.  
  - **Fake template** returns fake data inside a given template source.
- - **Fill entity** sets fake data inside a given Entity/Object.
+ - **Fake entity** sets fake data inside a given Entity/Object.
 
 ### Loop
 The loop, allows to generate multiple fake data in one row of code.
 
     $fakerino->fake('Name')->num(100);
 
-The num() method is also available for [complex fake data](https://github.com/niklongstone/Fakerino/wiki/Advance-Configuration) and fillTable.
+The num() method is also available for [complex fake data](https://github.com/niklongstone/Fakerino/wiki/Advance-Configuration) and fakeTable.
 
-### Fill table
-The fillTable method supports Mysql, Sqlite, PostgresSQL, Oracle, Microsoft SQL.
-```PHP $fakerino->num(100)->fillTable('tableName');```  
+### Fake table
+The fakeTable method supports Mysql, Sqlite, PostgresSQL, Oracle, Microsoft SQL.
+```PHP $fakerino->num(100)->fakeTable('tableName');```  
 
 The database connection must be set trough configuration's values.
 ```PHP
@@ -50,11 +49,11 @@ $fakerino->fakeTemplate('template/path/file.html');
 $fakerino->fakeTemplate('Hello Mr {{ surname }}');
 ```  
 
-### Fill entity
-The fill entity method, receive an Entity class in input and insert fake in every public properties and non public properties exposed by a public method setter.
+### Fake entity
+The fake entity method, receive an Entity class in input and insert fake in every public properties and non public properties exposed by a public method setter.
 ```
 $myEntity = new MyEntity();
-$fakerino->fillEntity($myEntity);
+$fakerino->fakeEntity($myEntity);
 
 class MyEntity
 {

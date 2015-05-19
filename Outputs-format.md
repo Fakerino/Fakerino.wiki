@@ -2,13 +2,13 @@
 
 ### String
 ```PHP
-echo $fakerino->fake('Name');
+$fakerino->fake('Name');
 ```
 ### Array
 ```PHP
-    $fakerino->fake('Name')->toArray();
+$fakerino->fake('Name')->toArray();
 ```
 ### Json
 ```PHP
-    $fakerino->fake('Name')->toJson();
+$fakerino->fake('Name')->toJson();
 ```

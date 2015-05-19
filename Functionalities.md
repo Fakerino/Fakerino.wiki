@@ -1,8 +1,10 @@
 # Functionalities
 
  - **Loop** generates N number of fake data.
- - **Fill entity** sets fake data inside a given Entity/Object.
  - **Fill table** sets fake data inside a given Entity/Object.
+
+ - **Fake template** returns fake data inside a given template source.
+ - **Fill entity** sets fake data inside a given Entity/Object.
 
 ### Loop
 The loop, allows to generate multiple fake data in one row of code.
@@ -32,6 +34,15 @@ $conf['database'] = array(
 );
 ```
 for further database configuration please read [Doctrine Dbal configuration](http://doctrine-dbal.readthedocs.org/en/latest/reference/configuration.html)
+
+### Fake template
+Providing a [Twig](http://twig.sensiolabs.org/) template, Fakerino can render the template with fake data inside.
+the fakeTemplate method accept both file or string.
+Examples:
+//file
+```PHP $fakerino->fakeTemplate('template/path/file.html');```  
+//string
+```PHP $fakerino->fakeTemplate('Hello Mr {{ surname }}');```  
 
 ### Fill entity
 The fill entity method, receive an Entity class in input and insert fake in every public properties and non public properties exposed by a public method setter.

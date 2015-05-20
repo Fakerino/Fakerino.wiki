@@ -1,4 +1,4 @@
-### Installation
+# Installation
 Use [Composer](https://getcomposer.org/download/) to manage the dependencies of your project.
 #### Inside your project
 ```sh

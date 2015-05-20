@@ -1,9 +1,15 @@
 # Installation
 Composer it's the fastest way to install Fakerino.
  - step 1 [get Composer]
- - step 2 run the command below from command line
- 
-```composer create-project fakerino/fakerino fakerino```
+```bash
+$ curl -sS https://getcomposer.org/installer | php
+```
+ - step 2 follow one of the options below
+
+   - integrated in your project
+`composer require fakerino/fakerino`
+   - as a standalone project
+`composer create-project fakerino/fakerino fakerino`
 
 
 ***

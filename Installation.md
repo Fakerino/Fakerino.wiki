@@ -1,12 +1,12 @@
 # Installation
 Use [Composer](https://getcomposer.org/download/) to manage the dependencies of your project.
-#### Inside your project
+## Inside your project
 ```sh
 composer require fakerino/fakerino
 cd vendor/fakerino/fakerino
 build/ods
 ```
-#### Like a stand-alone project with 
+## Like a stand-alone project with 
 ```sh
 composer create-project fakerino/fakerino fakerino
 ```

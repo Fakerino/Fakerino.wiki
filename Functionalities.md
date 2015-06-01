@@ -4,6 +4,7 @@
  - **Fale table** sets fake data inside a given Entity/Object.  
  - **Fake template** returns fake data inside a given template source.
  - **Fake entity** sets fake data inside a given Entity/Object.
+ - **Regular expression** support
 
 ### Loop
 The loop, allows to generate multiple fake data in one row of code.
@@ -78,3 +79,16 @@ class MyEntity
 }
 ```
 *Note* The pubblic setter name must start with 'set' (example: setMyVar)
+
+### Regular expression
+To fake a regular expression just call the fake method with the expression value.  
+Example:`$fakerino->fake('/\d{10}/');`  
+Ouput: 0483791034  
+
+The regular expression could be used combined with configuration values.  
+Example:   
+```PHP
+$fakeData = array('name', 'threeCharText' => '/\w{3}/');
+$fakerino->fake($fakeData);
+```
+ 

@@ -18,6 +18,12 @@ Below a list of the current supported fake data.
   * length (default: [1-5]),  
   * negative: true|false (default:false),  
   * type: decimal, hex, octal, binary (default: decimal)
+ * Date,   
+  options:  
+  * format: es Y-m-d
+  * startDate: 2015-01-01 (will fake a date into the startDate - now range)
+  * endDate: 2016-01-01 (in combination with startDate could fake date into range startDate endDate)
+ 
 
 ##ODS data
 Fakerino, from version 0.2.0 integrates the [Open Data Sample Project](https://github.com/niklongstone/open-data-sample), you can access to all the ODS data by simply call the filename.

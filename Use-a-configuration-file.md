@@ -37,6 +37,13 @@ With the above configuration you could fake the whole fake1 structure or the sec
 You could also continue to use the basic fake calls everytime (`$fakerino->fake('Name');`).
 
 ####Examples of supported configurations.
+#####Yaml configuration
+```YMl
+fake:
+  fakeMale:
+   - titlemale
+   - surname
+```
 #####Xml configuration
 ```XML
 <?xml version="1.0"?>

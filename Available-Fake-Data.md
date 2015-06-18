@@ -31,3 +31,6 @@ Fakerino, from version 0.2.0 integrates the [Open Data Sample Project](https://g
 for more information see the [List of available fake files] (https://github.com/niklongstone/open-data-sample/tree/master/data)
 
 If you need more data, you can add it without any particular programming skill, the ODS data files are a simple text files separated by new line.
+
+##Regular expression
+With the regular expression support is possible to fake every kind of custom data, additional information on [functionalities section](https://github.com/niklongstone/Fakerino/wiki/Functionalities#regular-expression)

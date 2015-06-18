@@ -1,6 +1,6 @@
 # Available Fake Data
-- **[Random generic](#framework-core-data):** text, integer, date.
-- **[Library based](#ods-data):** name, surname, country, postcode, and more in several languages.
+- **[Framework core data](#framework-core-data):** text, integer, date.
+- **[ODS based](#ods-data):** name, surname, country, postcode, and more in several languages.
 - **[Custom regex](#ods-data):** custom data, from regular expression support.
 
 Generating fake data is really easy, you can just call the Fakerino fake method with the desired type:

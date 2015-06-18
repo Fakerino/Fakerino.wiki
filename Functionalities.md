@@ -1,10 +1,11 @@
 # Functionalities
 
- - **Loop** generates N number of fake data.
- - **Fale table** sets fake data inside a given Entity/Object.  
- - **Fake template** returns fake data inside a given template source.
- - **Fake entity** sets fake data inside a given Entity/Object.
- - **Regular expression** support
+ - **[Loop](#loop)** generates N number of fake data.
+ - **[Fale table](#fake-table)** sets fake data inside a given Entity/Object.  
+ - **[Fake template](#fake-template)** returns fake data inside a given template source.
+ - **[Fake entity](#fake-entity)** sets fake data inside a given Entity/Object.
+ - **[Regular expression](#regular-expression)** support
+ - **[Seed](#seed)** set a fixed seed number for having on each call the same data.
 
 ### Loop
 The loop, allows to generate multiple fake data in one row of code.

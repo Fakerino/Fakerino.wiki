@@ -1,5 +1,5 @@
 # Available Fake Data
-- **[Random generic](#framework-custom-data):** text, integer, date.
+- **[Random generic](#framework-core-data):** text, integer, date.
 - **[Library based](#ods-data):** name, surname, country, postcode, and more in several languages.
 - **[Custom regex](#ods-data):** custom data, from regular expression support.
 
@@ -11,7 +11,7 @@ $fakerino->fake('nameFemale');
 
 Below a list of the current supported fake data.
 
-##Framework custom data
+##Framework core data
  * Text,  
   options:  
   * length (default:[3-20])

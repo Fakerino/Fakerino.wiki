@@ -1,7 +1,7 @@
 # Available Fake Data
-- **[Random generic](#framework-custom-data)** text, integer, date.
-- **[Library based](#ods-data)** name, surname, country, postcode, and much more in different languages.
-- **[Custom regex](#ods-data)** custom data, from regular expression support.
+- **[Random generic](#framework-custom-data):** text, integer, date.
+- **[Library based](#ods-data):** name, surname, country, postcode, and more in several languages.
+- **[Custom regex](#ods-data):** custom data, from regular expression support.
 
 Generating fake data is really easy, you can just call the Fakerino fake method with the desired type:
 ```PHP 

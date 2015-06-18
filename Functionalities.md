@@ -88,7 +88,10 @@ Ouput: 0483791034
 The regular expression could be used combined with configuration values.  
 Example:   
 ```PHP
-$fakeData = array('name', 'threeCharText' => '/\w{3}/');
-$fakerino->fake($fakeData);
+$arrayConfig = array('surname', 'threeCharText' => '/\w{3}/');
+$fakerino->fake($arrayConfig);
+//result:
+//Brown
+//abc 
 ```
  

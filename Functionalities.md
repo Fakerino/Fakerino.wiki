@@ -67,6 +67,7 @@ The fake entity method, receive an Entity class in input and insert fake in ever
 $myEntity = new MyEntity();
 $fakerino->fakeEntity($myEntity);
 
+//entity example
 class MyEntity
 {
     public $one;

@@ -100,6 +100,6 @@ $fakerino->fake($arrayConfig);
 If the seed is defined in each program run, you will receive the same fake data.
 ```php
 $fakerino->seed(123);
-$fakerino->fake('name');
+$fakerino->fake('surname');
 ```
 

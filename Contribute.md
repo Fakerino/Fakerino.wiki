@@ -1,4 +1,5 @@
 # Contribute
+__Fakerino needs you.__  
 Every contribution is really welcome.
 
 Easy step for contribute:
@@ -11,3 +12,4 @@ Easy step for contribute:
  - insert documentation on code, licence and author note and check the code style([PSR-2](http://www.php-fig.org/psr/psr-2/)) with tools like phpcs
  - make a pull request on the develop branch
 
+You could also contribute to increase the Fakerino supported data contributing to the [ODS project](https://github.com/niklongstone/open-data-sample)

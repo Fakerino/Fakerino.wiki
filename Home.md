@@ -1,8 +1,8 @@
-Fakerino is a *fake data generator* and it can potentially generates [*every kind of data*](https://github.com/niklongstone/Fakerino/wiki/Available-Fake-Data),
+Fakerino is a __fake data generator__ and it can potentially generates [*every kind of data*](https://github.com/niklongstone/Fakerino/wiki/Available-Fake-Data),
 from simple username and password to complex financial functions.
 
 The usage of Fakerino is mainly oriented to facilitate testing operation,
-like fill forms, *database* population, *TDD*, *BDD*, system *mocks*, and much more.
+like fill forms, __database__ population, __TDD__, __BDD__, system __mocks__, and much more.
 
 The logical approach is very easy, Fakerino provides some basic data types (also in different languages) but allows the developer to extends its own custom types.
 

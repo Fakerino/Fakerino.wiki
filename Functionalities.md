@@ -63,7 +63,7 @@ $fakerino->fakeTemplate('Hello Mr {{ surname }}');
 
 ### Fake entity
 The fake entity method, receive an Entity class in input and insert fake in every public properties and non public properties exposed by a public method setter.
-```
+```PHP
 $myEntity = new MyEntity();
 $fakerino->fakeEntity($myEntity);
 
@@ -99,7 +99,7 @@ $fakerino->fake($arrayConfig);
  
 ### Seed
 If the seed is defined in each program run, you will receive the same fake data.
-```php
+```PHP
 $fakerino->seed(123);
 $fakerino->fake('surname');
 ```

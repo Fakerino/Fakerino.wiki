@@ -1,7 +1,7 @@
 # Functionalities
 
  - **[Loop](#loop)** generates N number of fake data.
- - **[Fale table](#fake-table)** sets fake data inside a given Entity/Object.  
+ - **[Fake table](#fake-table)** sets fake data inside a given Entity/Object.  
  - **[Fake template](#fake-template)** returns fake data inside a given template source.
  - **[Fake entity](#fake-entity)** sets fake data inside a given Entity/Object.
  - **[Regular expression](#regular-expression)** support
